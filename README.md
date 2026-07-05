@@ -110,3 +110,6 @@ python visualize_curve.py
 - NumPy
 - SciPy
 - Matplotlib (for visualization only)
+
+##DESMOS LINK 
+https://www.desmos.com/calculator/c5e7ltapjj
